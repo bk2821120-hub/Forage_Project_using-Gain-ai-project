@@ -1,0 +1,1549 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 5426
+>>
+stream
+0.200025 w
+0 G
+1. g
+0. 841.8899999999999864 595. -842. re
+f
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 787.3703149606299121 Td
+(import pandas as pd) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 772.9703149606299348 Td
+(import numpy as np) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 758.5703149606299576 Td
+(import matplotlib.pyplot as plt) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 744.1703149606298666 Td
+(import seaborn as sns) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 729.7703149606298894 Td
+(import plotly.express as px) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 715.3703149606299121 Td
+(import plotly.graph_objects as go) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 688.9703149606298211 Td
+(df=pd.read_csv\("/content/Delinquency_prediction_dataset\(Delinquency_prediction_dataset\).csv") Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 674.5703149606298439 Td
+(\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 648.1703149606298666 Td
+(df) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 609.7703149606298894 Td
+(# **Dataset Overview**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 595.3703149606299121 Td
+(The dataset consists of 500 records and 19 attributes, representing customer demographic,) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 580.9703149606298211 Td
+(financial, and credit-related information. The data includes numerical, categorical, and monthly) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 566.5703149606299576 Td
+(payment status features, making it suitable for credit behavior analysis.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 540.1703149606298666 Td
+(df.sample\(10\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 501.7703149606299462 Td
+(# **. Data Structure and Types**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 472.9703149606299917 Td
+(The dataset contains:) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 444.1703149606300371 Td
+(5 numerical \(float\) columns such as Income, Credit Score, and Loan Balance) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 415.3703149606300826 Td
+(4 integer columns including Age, Missed Payments, and Account Tenure) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 386.5703149606301281 Td
+(10 categorical \(object\) columns such as Employment Status, Location, and monthly payment) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 372.1703149606301508 Td
+(status) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 343.3703149606301963 Td
+(The total memory usage of the dataset is approximately 74 KB, indicating efficient data) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 328.9703149606301622 Td
+(storage.bold text) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 302.5703149606301849 Td
+(df.info\(\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 276.1703149606302077 Td
+(<class 'pandas.core.frame.DataFrame'>) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 261.7703149606302304 Td
+(RangeIndex: 500 entries, 0 to 499) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 247.3703149606302532 Td
+(Data columns \(total 19 columns\):) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 232.9703149606302759 Td
+( #   Column                Non-Null Count  Dtype  ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 218.5703149606302986 Td
+(---  ------                --------------  -----  ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 204.1703149606303214 Td
+( 0   Customer_ID           500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 189.7703149606303441 Td
+( 1   Age                   500 non-null    int64  ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 175.3703149606303668 Td
+( 2   Income                461 non-null    float64) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 160.9703149606303896 Td
+( 3   Credit_Score          498 non-null    float64) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 146.5703149606304123 Td
+( 4   Credit_Utilization    500 non-null    float64) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 132.1703149606304351 Td
+( 5   Missed_Payments       500 non-null    int64  ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 117.7703149606304578 Td
+( 6   Delinquent_Account    500 non-null    int64  ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 103.3703149606304805 Td
+( 7   Loan_Balance          471 non-null    float64) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 88.9703149606305033 Td
+( 8   Debt_to_Income_Ratio  500 non-null    float64) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 74.570314960630526 Td
+( 9   Employment_Status     500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 60.1703149606305487 Td
+( 10  Account_Tenure        500 non-null    int64  ) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 4552
+>>
+stream
+0.200025 w
+0 G
+1. g
+0. 841.8899999999999864 595. -842. re
+f
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 787.3703149606299121 Td
+( 11  Credit_Card_Type      500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 772.9703149606299348 Td
+( 12  Location              500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 758.5703149606299576 Td
+( 13  Month_1               500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 744.1703149606298666 Td
+( 14  Month_2               500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 729.7703149606298894 Td
+( 15  Month_3               500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 715.3703149606299121 Td
+( 16  Month_4               500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 700.9703149606298211 Td
+( 17  Month_5               500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 686.5703149606298439 Td
+( 18  Month_6               500 non-null    object ) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 672.1703149606298666 Td
+(dtypes: float64\(5\), int64\(4\), object\(10\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 657.7703149606298894 Td
+(memory usage: 74.3+ KB) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 616.9703149606298211 Td
+(df["Customer_ID"].unique\(\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 578.5703149606298439 Td
+(df.describe\(\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 525.7703149606298894 Td
+(# **. Statistical Summary**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 511.3703149606299121 Td
+(Key observations from the statistical analysis:) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 496.9703149606299348 Td
+(The average age of customers is approximately 46 years.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 482.5703149606299576 Td
+(The mean income is around 108,380, with a wide variation indicating diverse income groups.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 468.1703149606299803 Td
+(The average credit score is approximately 578, ranging from 301 to 847.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 453.770314960630003 Td
+(The mean debt-to-income ratio is 0.30, suggesting moderate debt levels for most customers.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 439.3703149606300258 Td
+(The average loan balance is about 48,654, with some customers having significantly higher) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 424.9703149606300485 Td
+(balances.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 398.5703149606300713 Td
+(df.isnull\(\).sum\(\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 360.170314960630094 Td
+(# . **Missing Data Analysis**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 331.3703149606301395 Td
+(Missing values were identified in the following columns:) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 302.5703149606301849 Td
+(Income: 39 missing values) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 288.1703149606302077 Td
+(**bold text**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 273.7703149606302304 Td
+(Credit_Score: 2 missing values) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 244.9703149606302759 Td
+(Loan_Balance: 29 missing values) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 216.1703149606303214 Td
+(No missing values were found in categorical or monthly payment columns.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 189.7703149606303441 Td
+(df.value_counts\(\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 151.3703149606303668 Td
+(# **It returns how many times each complete row appears in the DataFrame.**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 122.5703149606304123 Td
+(Example) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 108.1703149606304351 Td
+(df.value_counts\(\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 64.9703149606305033 Td
+(Use case:) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 4967
+>>
+stream
+0.200025 w
+0 G
+1. g
+0. 841.8899999999999864 595. -842. re
+f
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 772.9703149606299348 Td
+(Detect duplicate records) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 744.1703149606298666 Td
+(Check if the same customer row appears multiple times) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 717.7703149606298894 Td
+(df.shape) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 679.3703149606299121 Td
+(month_cols = ["Month_1","Month_2","Month_3","Month_4","Month_5","Month_6"]) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 652.9703149606298211 Td
+(month_map = {) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 638.5703149606298439 Td
+(    'On-time': 0,) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 624.1703149606298666 Td
+(    'Late': 1,) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 609.7703149606298894 Td
+(    'Missed': 2) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 595.3703149606299121 Td
+(}) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 580.9703149606298211 Td
+(df[month_cols]=df[month_cols].replace\(month_map\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 554.5703149606299576 Td
+(/tmp/ipython-input-3799056620.py:6: FutureWarning: Downcasting behavior in `replace` is) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 540.1703149606298666 Td
+(deprecated and will be removed in a future version. To retain the old behavior, explicitly call) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 525.770314960630003 Td
+(`result.infer_objects\(copy=False\)`. To opt-in to the future behavior, set) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 511.3703149606299689 Td
+(`pd.set_option\('future.no_silent_downcasting', True\)`) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 496.9703149606299917 Td
+(  df[month_cols]=df[month_cols].replace\(month_map\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 456.1703149606300371 Td
+(from sklearn.impute import SimpleImputer) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 441.7703149606300599 Td
+(num_cols = df.select_dtypes\(include=['int64', 'float64']\).columns) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 427.3703149606300826 Td
+(num_imputer = SimpleImputer\(strategy='median'\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 412.9703149606301054 Td
+(df[num_cols] = num_imputer.fit_transform\(df[num_cols]\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 384.1703149606301508 Td
+(cat_cols = df.select_dtypes\(include=['object']\).columns) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 369.7703149606301736 Td
+(cat_imputer = SimpleImputer\(strategy='most_frequent'\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 355.3703149606301963 Td
+(df[cat_cols] = cat_imputer.fit_transform\(df[cat_cols]\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 326.5703149606301849 Td
+(print\("\\nMissing values after imputation:"\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 312.1703149606302077 Td
+(print\(df.isnull\(\).sum\(\)\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 283.3703149606302532 Td
+(for col in num_cols:) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 268.9703149606302759 Td
+(    Q1 = df[col].quantile\(0.25\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 254.5703149606302986 Td
+(    Q3 = df[col].quantile\(0.75\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 240.1703149606303214 Td
+(    IQR = Q3 - Q1) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 225.7703149606303441 Td
+(    outliers = df[\(df[col] < Q1 - 1.5 * IQR\) | \(df[col] > Q3 + 1.5 * IQR\)]) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 211.3703149606303668 Td
+(    print\(f"{col} - Number of anomalies:", outliers.shape[0]\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 182.5703149606304123 Td
+(df.to_csv\("cleaned_dataset.csv", index=False\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 168.1703149606304351 Td
+(print\("\\nData preprocessing completed."\)) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 112.9703149606305033 Td
+(Missing values after imputation:) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 98.570314960630526 Td
+(Customer_ID             0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 84.1703149606305487 Td
+(Age                     0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 69.7703149606305715 Td
+(Income                  0) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 5054
+>>
+stream
+0.200025 w
+0 G
+1. g
+0. 841.8899999999999864 595. -842. re
+f
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 787.3703149606299121 Td
+(Credit_Score            0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 772.9703149606299348 Td
+(Credit_Utilization      0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 758.5703149606299576 Td
+(Missed_Payments         0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 744.1703149606298666 Td
+(Delinquent_Account      0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 729.7703149606298894 Td
+(Loan_Balance            0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 715.3703149606299121 Td
+(Debt_to_Income_Ratio    0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 700.9703149606298211 Td
+(Employment_Status       0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 686.5703149606298439 Td
+(Account_Tenure          0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 672.1703149606298666 Td
+(Credit_Card_Type        0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 657.7703149606298894 Td
+(Location                0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 643.3703149606299121 Td
+(Month_1                 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 628.9703149606298211 Td
+(Month_2                 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 614.5703149606298439 Td
+(Month_3                 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 600.1703149606298666 Td
+(Month_4                 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 585.7703149606297757 Td
+(Month_5                 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 571.3703149606299121 Td
+(Month_6                 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 556.9703149606298211 Td
+(dtype: int64) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 542.5703149606299576 Td
+(Age - Number of anomalies: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 528.1703149606298666 Td
+(Income - Number of anomalies: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 513.770314960630003 Td
+(Credit_Score - Number of anomalies: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 499.3703149606299689 Td
+(Credit_Utilization - Number of anomalies: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 484.9703149606299917 Td
+(Missed_Payments - Number of anomalies: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 470.5703149606300144 Td
+(Delinquent_Account - Number of anomalies: 80) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 456.1703149606300371 Td
+(Loan_Balance - Number of anomalies: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 441.7703149606300599 Td
+(Debt_to_Income_Ratio - Number of anomalies: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 427.3703149606300826 Td
+(Account_Tenure - Number of anomalies: 0) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 398.5703149606301281 Td
+(Data preprocessing completed.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 357.7703149606301736 Td
+(# **. Missing Data Handling \(Imputation\)**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 328.9703149606301622 Td
+(To maintain data integrity:) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 300.1703149606302077 Td
+(Numerical columns were imputed using the median, as it is robust to outliers.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 271.3703149606302532 Td
+(Categorical columns were imputed using the most frequent value.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 242.5703149606302986 Td
+(After imputation, all missing values were successfully handled, and the dataset contained no null) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 228.1703149606303214 Td
+(values.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 199.3703149606303668 Td
+(# **. Anomaly Detection**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 170.5703149606304123 Td
+(The Interquartile Range \(IQR\) method was used to detect anomalies in numerical features.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 141.7703149606304578 Td
+(Most variables showed no significant anomalies.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 112.9703149606305033 Td
+(The Delinquent_Account column showed 80 anomalies, which is expected as it is a binary) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 98.570314960630526 Td
+(variable and represents customer delinquency behavior rather than data errors.) Tj
+ET
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 5212
+>>
+stream
+0.200025 w
+0 G
+1. g
+0. 841.8899999999999864 595. -842. re
+f
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 787.3703149606299121 Td
+(# **. Conclusion**) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 758.5703149606299576 Td
+(This project successfully implemented a structured and systematic approach to data cleaning) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 744.1703149606298666 Td
+(and preprocessing, combining traditional statistical methods with Generative AI–assisted) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 729.7703149606298894 Td
+(insights to enhance data quality and analytical accuracy. The dataset, which contains customer) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 715.3703149606299121 Td
+(demographic, financial, and credit-related information, was thoroughly explored to understand its) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 700.9703149606298211 Td
+(structure, variable distributions, and potential data quality issues.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 672.1703149606298666 Td
+(**Statistical analysis** techniques were used to examine key numerical features such as age,) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 657.7703149606298894 Td
+(income, credit score, loan balance, and debt-to-income ratio. These techniques provided a clear) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 643.3703149606299121 Td
+(understanding of customer financial behavior and revealed meaningful patterns across different) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 628.9703149606298211 Td
+(customer segments. Missing values identified in critical attributes were handled using) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 614.5703149606298439 Td
+(appropriate imputation strategies, with Generative AI tools assisting in recommending industry) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 600.1703149606298666 Td
+(best practices for selecting suitable imputation methods. Median imputation was applied to) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 585.7703149606297757 Td
+(numerical variables to minimize the impact of extreme values and ensure data consistency.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 556.9703149606298211 Td
+(**Anomaly detection** was performed using the Interquartile Range \(IQR\) method to identify) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 542.5703149606299576 Td
+(unusual or extreme observations. Generative AI was used to support the interpretation of) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 528.1703149606298666 Td
+(detected anomalies, helping distinguish between genuine data errors and valid behavioral) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 513.770314960630003 Td
+(patterns. Most variables showed no significant anomalies, while delinquency-related variations) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 499.3703149606299689 Td
+(were retained as they represent meaningful customer behavior rather than noise.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 470.5703149606300144 Td
+(Throughout the preprocessing phase, Generative AI played a supportive and advisory role,) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 456.1703149606300371 Td
+(assisting in dataset summarization, pattern recognition, anomaly interpretation, and) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 441.7703149606300599 Td
+(decision-making related to data preparation. These AI-generated insights complemented human) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 427.3703149606300826 Td
+(judgment and statistical validation, ensuring that all preprocessing steps were transparent,) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 412.9703149606301054 Td
+(justified, and reliable.) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 384.1703149606301508 Td
+(In conclusion, the dataset was successfully cleaned, validated, and prepared using a) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 369.7703149606301736 Td
+(combination of statistical techniques and Generative AI–assisted analysis. The final processed) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 355.3703149606301963 Td
+(dataset is now suitable for advanced analytical tasks, including data visualization, credit risk) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 340.970314960630219 Td
+(assessment, and machine learning model development for predicting customer behavior. The) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 326.5703149606301849 Td
+(integration of Generative AI in the preprocessing workflow demonstrates its effectiveness as a) Tj
+ET
+BT
+/F1 12 Tf
+13.7999999999999989 TL
+0. g
+42.5196850393700814 312.1703149606302077 Td
+(decision-support tool in modern data analytics projects.) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R ]
+/Count 5
+>>
+endobj
+13 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+14 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+15 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+16 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+17 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+18 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+19 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+20 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+21 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+22 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+23 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+24 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+25 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+26 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 13 0 R
+/F2 14 0 R
+/F3 15 0 R
+/F4 16 0 R
+/F5 17 0 R
+/F6 18 0 R
+/F7 19 0 R
+/F8 20 0 R
+/F9 21 0 R
+/F10 22 0 R
+/F11 23 0 R
+/F12 24 0 R
+/F13 25 0 R
+/F14 26 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+27 0 obj
+<<
+/Producer (jsPDF 2.5.1)
+/CreationDate (D:20251231220038+05'30')
+>>
+endobj
+28 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 29
+0000000000 65535 f 
+0000026176 00000 n 
+0000028023 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000005630 00000 n 
+0000005767 00000 n 
+0000010371 00000 n 
+0000010508 00000 n 
+0000015527 00000 n 
+0000015665 00000 n 
+0000020772 00000 n 
+0000020911 00000 n 
+0000026258 00000 n 
+0000026384 00000 n 
+0000026515 00000 n 
+0000026649 00000 n 
+0000026787 00000 n 
+0000026911 00000 n 
+0000027040 00000 n 
+0000027172 00000 n 
+0000027308 00000 n 
+0000027436 00000 n 
+0000027563 00000 n 
+0000027692 00000 n 
+0000027825 00000 n 
+0000027927 00000 n 
+0000028276 00000 n 
+0000028362 00000 n 
+trailer
+<<
+/Size 29
+/Root 28 0 R
+/Info 27 0 R
+/ID [ <CD0DF93C32F2049FCD3D58870250F94A> <CD0DF93C32F2049FCD3D58870250F94A> ]
+>>
+startxref
+28466
+%%EOF
